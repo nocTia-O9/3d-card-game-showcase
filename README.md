@@ -1,11 +1,15 @@
 # 3D 卡牌游戏 · 核心代码展示
 
+> **可玩演示 / Playable Windows Demo**  
+> [下载完整 Windows 版 / Download the complete Windows build](https://github.com/nocTia-O9/3d-card-game-showcase/releases/tag/windows-demo)  
+> 解压 ZIP 后，打开 `Windows/MyCard.exe`。 / Extract the entire ZIP, then run `Windows/MyCard.exe`.
+
 > **游戏设计文档 / Game Design Document (GDD)**  
 > [中文原稿（DOC）](docs/The_Final_Oath_Original_GDD_CN.doc) · [English translation (DOCX)](docs/The_Final_Oath_Original_GDD_EN.docx)
 
 Unity / C# 卡牌项目，围绕卡组管理、回合战斗、房间地图和界面交互组织代码。
 
-此仓库供作品集与代码阅读使用，展示 63 个核心 C# 脚本及 UI Toolkit 布局。完整场景、美术、音频、第三方插件和游戏成品保留在完整项目中；本展示版不能直接作为完整 Unity 游戏运行。
+此仓库供作品集与代码阅读使用，展示 63 个核心 C# 脚本及 UI Toolkit 布局。完整 Unity 工程另含场景、美术、音频和第三方插件。可玩构建见上方 Release。
 
 ## 先看这些代码
 
